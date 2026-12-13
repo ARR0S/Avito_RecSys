@@ -1,0 +1,7 @@
+polars==1.35.2
+lightgbm>=4.5,<5
+numpy>=1.26,<3
+pandas>=2,<3
+pyarrow>=16
+scipy>=1.11
+tqdm>=4.66
